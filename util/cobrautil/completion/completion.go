@@ -17,6 +17,9 @@ import (
 //go:fix inline
 type ValidArgsFn = cobra.CompletionFunc
 
+// Disable disables file completion.
+//
+// Deprecated: use [cobra.NoFileCompletions].
 func Disable(cmd *cobra.Command, args []string, toComplete string) ([]string, cobra.ShellCompDirective) {
 	return nil, cobra.ShellCompDirectiveNoSpace
 }
